@@ -46,7 +46,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: Stevie-raw/seaworthy@v1
+      - uses: Stevie-raw/seaworthy@main
         with:
           file: business.json
           min-odds: 40 # optional: fail the run if today's odds are under 40%
