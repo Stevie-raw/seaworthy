@@ -1,0 +1,25 @@
+{
+  "help": "An invented business with invented numbers, to show what the crew does.",
+  "name": "Fogwhistle",
+  "what": "A calm puzzle game about guiding lost ships home through the fog.",
+  "currency": "$",
+  "sells": "once",
+  "months": 24,
+  "goal": { "total": 8000 },
+  "evidence": "signups",
+  "edge": "Hand-made fog physics that took a year to get right.",
+  "dependsOn": ["Steam"],
+  "rivals": [
+    { "name": "similar puzzle games", "price": 14.99 }
+  ],
+  "numbers": {
+    "price": 9.99,
+    "storeFee": 30,
+    "visitors": [1800, 4000, 9000],
+    "growth": [-12, -7, -3],
+    "conversion": [1, 2.2, 4],
+    "monthlyBills": 180,
+    "cash": 2500,
+    "market": 300000
+  }
+}

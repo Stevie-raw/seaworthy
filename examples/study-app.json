@@ -1,0 +1,29 @@
+{
+  "help": "An invented business with invented numbers, to show what the crew does.",
+  "name": "Crambrella",
+  "what": "An app that turns your notes into quick quizzes the night before a test.",
+  "currency": "$",
+  "sells": "monthly",
+  "months": 24,
+  "goal": { "perMonth": 800 },
+  "evidence": "talked",
+  "edge": "",
+  "dependsOn": ["the app stores", "one AI provider"],
+  "rivals": [
+    { "name": "a big flashcard app", "price": 7.99 }
+  ],
+  "numbers": {
+    "price": 4.99,
+    "costPerSale": 0.6,
+    "storeFee": 15,
+    "visitors": 2200,
+    "growth": 2,
+    "conversion": 1.5,
+    "churn": 18,
+    "adSpend": 450,
+    "costPerClick": 0.5,
+    "monthlyBills": 220,
+    "cash": 3500,
+    "market": 2000000
+  }
+}

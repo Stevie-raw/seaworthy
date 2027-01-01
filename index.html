@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seaworthy: will your business float?</title>
+  <meta name="description" content="Seven agents try to sink your business model before the market does. Then they work out the plan with the best odds. Free, open source, and your numbers never leave your browser.">
+  <meta property="og:title" content="Seaworthy: will your business float?">
+  <meta property="og:description" content="Seven agents try to sink your business model before the market does. Then they work out the plan with the best odds.">
+  <meta property="og:image" content="https://stevie-raw.github.io/seaworthy/docs/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#cfe7ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1a2e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="web/flags/lookout.svg" type="image/svg+xml">
+  <link rel="preload" href="web/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="web/style.css">
+  <script type="module" src="web/app.js"></script>
+</head>
+<body data-state="form">
+  <header class="sky">
+    <div class="bar">
+      <a class="brand" href="./">
+        <svg viewBox="0 0 32 24" width="32" height="24" aria-hidden="true"><circle cx="16" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="3"/><path d="M1 12h30" stroke="currentColor" stroke-width="3"/></svg>
+        Seaworthy
+      </a>
+      <a href="https://github.com/Stevie-raw/seaworthy">Source code</a>
+    </div>
+    <div class="hero">
+      <div class="pitch">
+        <h1>Will your business float?</h1>
+        <p>Seven agents try to sink your business model before the market does. Then they work out the plan with the best odds.</p>
+      </div>
+      <div class="reading" id="reading" hidden></div>
+      <div class="ship" id="ship"></div>
+    </div>
+    <div class="water" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <form id="papers" novalidate></form>
+    <section id="talk" aria-live="polite" hidden></section>
+    <div id="report" hidden></div>
+    <noscript><p class="plain">This page needs JavaScript, because the whole crew runs in your browser.</p></noscript>
+  </main>
+
+  <footer>
+    <p>Everything runs in your browser. Your numbers never leave it.</p>
+    <p>Made by Stefan Rawlins, who also makes games. <a href="https://github.com/Stevie-raw/seaworthy">Read the code, or help build it</a>.</p>
+  </footer>
+</body>
+</html>

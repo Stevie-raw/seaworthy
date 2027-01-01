@@ -1,0 +1,43 @@
+{
+  "name": "seaworthy",
+  "version": "1.0.0",
+  "description": "A crew of agents that tries to sink your business model before the market does.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "seaworthy": "bin/seaworthy.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "npx --yes http-server -p 8080 -c-1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stevie-raw/seaworthy.git"
+  },
+  "homepage": "https://stevie-raw.github.io/seaworthy/",
+  "bugs": "https://github.com/Stevie-raw/seaworthy/issues",
+  "keywords": [
+    "business-model",
+    "agents",
+    "monte-carlo",
+    "simulation",
+    "startup",
+    "unit-economics",
+    "indie-games",
+    "github-action"
+  ],
+  "author": "Stefan Rawlins",
+  "license": "MIT"
+}

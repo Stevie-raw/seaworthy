@@ -1,0 +1,27 @@
+{
+  "help": "An invented business with invented numbers, to show what the crew does.",
+  "name": "Wheelhouse Calls",
+  "what": "A bike mechanic who comes to your house.",
+  "currency": "$",
+  "sells": "once",
+  "months": 24,
+  "goal": { "perMonth": 1500 },
+  "evidence": "sales",
+  "edge": "You never have to carry a broken bike anywhere.",
+  "dependsOn": ["one mechanic"],
+  "rivals": [
+    { "name": "the bike shop in town", "price": 40 }
+  ],
+  "numbers": {
+    "price": 45,
+    "costPerSale": 11,
+    "storeFee": 3,
+    "visitors": 350,
+    "conversion": 11,
+    "repeat": 4,
+    "monthlyBills": 550,
+    "cash": 2500,
+    "market": 20000,
+    "capacity": 45
+  }
+}

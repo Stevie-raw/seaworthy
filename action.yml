@@ -1,0 +1,36 @@
+name: Seaworthy
+description: A crew of agents that tries to sink your business model before the market does.
+author: Stefan Rawlins
+
+branding:
+  icon: anchor
+  color: blue
+
+inputs:
+  file:
+    description: The business file to inspect.
+    default: business.json
+  min-odds:
+    description: Fail the run if the odds today, without the plan, are under this percentage.
+    default: '0'
+  voyages:
+    description: How many futures to simulate.
+    default: '10000'
+  anthropic-api-key:
+    description: Optional. Lets each agent also ask Claude for a second look.
+    default: ''
+  model:
+    description: The Claude model to use when a key is given.
+    default: claude-sonnet-5-6
+
+outputs:
+  odds:
+    description: The odds of reaching the goal today, in percent.
+  odds-with-plan:
+    description: The odds with the crew's plan in place, in percent.
+  verdict:
+    description: What the Captain says.
+
+runs:
+  using: node24
+  main: action/run.js
